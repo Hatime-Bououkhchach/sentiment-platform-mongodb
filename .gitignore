@@ -1,0 +1,28 @@
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# Fichiers compilés Python
+__pycache__/
+*.py[cod]
+
+# Fichiers de configuration contenant des mots de passe
+.env
+
+# Modèles IA lourds et artefacts générés (évite d'alourdir Git)
+artifacts/
+*.joblib
+*.pkl
+
+# Fichiers temporaires système / VS Code
+.vscode/
+.DS_Store
+Thumbs.db
+# Données brutes lourdes, sauvegardes et notes perso
+data/raw/*.csv
+backup/
+note.txt
+
+# Cache pytest
+.pytest_cache/

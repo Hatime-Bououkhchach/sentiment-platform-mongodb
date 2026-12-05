@@ -1,0 +1,6 @@
+Benchmark MongoDB explain() sur filtre {'product_id': 'AVqkIhwDv8e3D1O-lebb'}
+-------------------------------------------------------
+AVANT INDEX : stage=COLLSCAN | docsExaminés=34537 | clesExaminées=0 | renvoyés=2814 | temps=27 ms
+APRES INDEX : stage=IXSCAN | docsExaminés=2814 | clesExaminées=2814 | renvoyés=2814 | temps=4 ms
+Index actifs : ['_id_', 'idx_comment_id_unique', 'idx_product_id', 'idx_date', 'idx_sentiment', 'idx_text_search']
+Recherche texte ('battery') : 1251 résultats

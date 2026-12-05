@@ -1,0 +1,13 @@
+﻿# --- Base de données MongoDB ---
+pymongo>=4.6.0
+certifi>=2024.2.2
+
+# --- Configuration & Validation Contrat ---
+python-dotenv>=1.0.1
+pydantic>=2.6.0
+
+# --- Manipulation de données (ETL) ---
+pandas>=2.2.0
+
+# --- Tests automatisés ---
+pytest>=8.0.0
